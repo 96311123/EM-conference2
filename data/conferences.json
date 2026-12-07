@@ -386,7 +386,9 @@
     "country_or_state": "Massachusetts",
     "venue": "",
     "source_url": "https://professional.heart.org/en/meetings/resuscitation-science-symposium",
-    "note": ""
+    "fallback": true,
+    "note": "備援資料：AHA ReSS 官網 Key Dates for #ReSS27",
+    "manual": true
   },
   {
     "society": "SAEM",
