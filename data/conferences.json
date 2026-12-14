@@ -291,7 +291,7 @@
     "country_or_state": "CA",
     "venue": "San Francisco Marriott Marquis",
     "source_url": "https://www.saem.org/meetings-and-events/future-meetings",
-    "note": ""
+    "note": "本次擷取失敗，沿用上次結果"
   },
   {
     "society": "IFEM",
@@ -386,9 +386,7 @@
     "country_or_state": "Massachusetts",
     "venue": "",
     "source_url": "https://professional.heart.org/en/meetings/resuscitation-science-symposium",
-    "fallback": true,
-    "note": "備援資料：AHA ReSS 官網 Key Dates for #ReSS27",
-    "manual": true
+    "note": ""
   },
   {
     "society": "SAEM",
@@ -401,7 +399,7 @@
     "country_or_state": "TX",
     "venue": "JW Marriott Austin",
     "source_url": "https://www.saem.org/meetings-and-events/future-meetings",
-    "note": ""
+    "note": "本次擷取失敗，沿用上次結果"
   },
   {
     "society": "ACEP",
@@ -440,7 +438,7 @@
     "country_or_state": "NV",
     "venue": "Paris Las Vegas",
     "source_url": "https://www.saem.org/meetings-and-events/future-meetings",
-    "note": "year inferred from meeting code"
+    "note": "year inferred from meeting code ｜ 本次擷取失敗，沿用上次結果"
   },
   {
     "society": "ACEP",
