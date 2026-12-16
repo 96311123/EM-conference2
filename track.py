@@ -175,6 +175,30 @@ def load_history(archive: list[dict]) -> list[dict]:
     return [r for r in rows if key(r) not in have]
 
 
+def keep_previous_deadlines(new: list[dict], old: list[dict]) -> tuple[list[dict], list[str]]:
+    """
+    某學會這次死線頁抓不到（例如 SAEM 官網 2026-12 起啟用瀏覽器驗證、回 HTTP 202），
+    就沿用上次抓到的日期，而不是把整個學會換成「未公布」。
+    只有這次「完全沒有日期、而且是擷取失敗」的學會才沿用；有抓到新資料就以新資料為準。
+    """
+    notes = []
+    failed = {d["society"] for d in new
+              if not d.get("date_iso") and (d.get("note") or "").startswith("擷取失敗")}
+    got_dates = {d["society"] for d in new if d.get("date_iso")}
+    for soc in sorted(failed - got_dates):
+        prev = [dict(d) for d in old if d.get("society") == soc and d.get("date_iso")]
+        if not prev:
+            continue
+        new = [d for d in new if d.get("society") != soc]
+        for d in prev:
+            if "沿用" not in (d.get("note") or ""):
+                d["note"] = ((d.get("note") or "") + " 官網暫時擋自動擷取，沿用上次擷取結果").strip()
+        new += prev
+        notes.append(f"{soc} 死線：官網擋自動擷取，沿用上次的 {len(prev)} 筆日期")
+    new.sort(key=lambda d: (d.get("date_iso") or "9999", d.get("society", ""), d.get("track", "")))
+    return new, notes
+
+
 def tsem_tentative(today: date | None = None) -> list[dict]:
     """
     台灣急診醫學會年會：慣例在六月最後一週的週五、週六舉行，但官網不會
@@ -488,6 +512,8 @@ def main() -> int:
         merged, warnings = merge_with_previous(fresh, old, ok_societies)
         try:
             deadlines = [asdict(d) for d in collect_deadlines()]
+            deadlines, dl_kept = keep_previous_deadlines(deadlines, old_dl)
+            gap_notes.extend(dl_kept)
         except Exception as exc:
             print(f"[error] 死線擷取整體失敗：{type(exc).__name__}: {exc}")
             deadlines = old_dl

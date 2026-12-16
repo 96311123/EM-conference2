@@ -1,5 +1,149 @@
 [
   {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Advanced EM Workshops",
+    "kind": "open",
+    "date_iso": "2026-08-03",
+    "date_text": "August 3, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Didactics",
+    "kind": "open",
+    "date_iso": "2026-08-03",
+    "date_text": "August 3, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "IGNITE!",
+    "kind": "open",
+    "date_iso": "2026-09-02",
+    "date_text": "September 2, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Innovations",
+    "kind": "open",
+    "date_iso": "2026-09-02",
+    "date_text": "September 2, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Advanced EM Workshops",
+    "kind": "close",
+    "date_iso": "2026-09-16",
+    "date_text": "September 16, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Didactics",
+    "kind": "close",
+    "date_iso": "2026-09-23",
+    "date_text": "September 23, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Abstracts",
+    "kind": "open",
+    "date_iso": "2026-11-02",
+    "date_text": "November 2, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Clinical Images",
+    "kind": "open",
+    "date_iso": "2026-11-02",
+    "date_text": "November 2, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "IGNITE!",
+    "kind": "close",
+    "date_iso": "2026-11-09",
+    "date_text": "November 9, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Innovations",
+    "kind": "close",
+    "date_iso": "2026-11-09",
+    "date_text": "November 9, 2026",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Abstracts",
+    "kind": "close",
+    "date_iso": "2027-01-05",
+    "date_text": "January 5, 2027",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
+    "society": "SAEM",
+    "cycle": "SAEM27",
+    "track": "Clinical Images",
+    "kind": "close",
+    "date_iso": "2027-01-12",
+    "date_text": "January 12, 2027",
+    "status": "announced",
+    "confidence": "high",
+    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
+    "note": "官網暫時擋自動擷取，沿用 2026-11 擷取結果"
+  },
+  {
     "society": "EUSEM",
     "cycle": "",
     "track": "",
@@ -22,17 +166,5 @@
     "confidence": "high",
     "source_url": "https://www.ifem.cc/about_congress",
     "note": "當期 congress 官網尚未開放投稿；每年約在會期前 8–10 個月公布"
-  },
-  {
-    "society": "SAEM",
-    "cycle": "",
-    "track": "",
-    "kind": "close",
-    "date_iso": "",
-    "date_text": "",
-    "status": "tba",
-    "confidence": "low",
-    "source_url": "https://www.saem.org/meetings-and-events/annual-meeting/annual-meeting-navigation/education/submission-deadlines",
-    "note": "擷取失敗：BlockedError: 被網站的瀏覽器驗證擋下（HTTP 202）"
   }
 ]
